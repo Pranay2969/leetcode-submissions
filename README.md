@@ -37,6 +37,7 @@ My LeetCode.com problem submissions
 | [0322-coin-change](https://github.com/Pranay2969/leetcode-submissions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Pranay2969/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/Pranay2969/leetcode-submissions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Pranay2969/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/Pranay2969/leetcode-submissions/tree/master/0682-baseball-game) |
 | [0875-koko-eating-bananas](https://github.com/Pranay2969/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
