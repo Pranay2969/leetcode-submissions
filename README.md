@@ -27,6 +27,7 @@ My LeetCode.com problem submissions
 | [0152-maximum-product-subarray](https://github.com/Pranay2969/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pranay2969/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Pranay2969/leetcode-submissions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Pranay2969/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Pranay2969/leetcode-submissions/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Pranay2969/leetcode-submissions/tree/master/0209-minimum-size-subarray-sum) |
@@ -88,6 +89,7 @@ My LeetCode.com problem submissions
 | [0075-sort-colors](https://github.com/Pranay2969/leetcode-submissions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Pranay2969/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pranay2969/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0844-backspace-string-compare](https://github.com/Pranay2969/leetcode-submissions/tree/master/0844-backspace-string-compare) |
 ## Binary Search
 |  |
@@ -104,6 +106,7 @@ My LeetCode.com problem submissions
 | [0007-reverse-integer](https://github.com/Pranay2969/leetcode-submissions/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Pranay2969/leetcode-submissions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Pranay2969/leetcode-submissions/tree/master/0062-unique-paths) |
+| [0189-rotate-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Pranay2969/leetcode-submissions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Pranay2969/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Pranay2969/leetcode-submissions/tree/master/0268-missing-number) |
