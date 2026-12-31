@@ -67,6 +67,7 @@ My LeetCode.com problem submissions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Pranay2969/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0010-regular-expression-matching](https://github.com/Pranay2969/leetcode-submissions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/Pranay2969/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Pranay2969/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Pranay2969/leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
@@ -171,6 +172,7 @@ My LeetCode.com problem submissions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Pranay2969/leetcode-submissions/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/Pranay2969/leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Pranay2969/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Pranay2969/leetcode-submissions/tree/master/0055-jump-game) |
@@ -217,6 +219,7 @@ My LeetCode.com problem submissions
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Pranay2969/leetcode-submissions/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/Pranay2969/leetcode-submissions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Pranay2969/leetcode-submissions/tree/master/0231-power-of-two) |
 ## Heap (Priority Queue)
