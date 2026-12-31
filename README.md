@@ -70,6 +70,7 @@ My LeetCode.com problem submissions
 | [0014-longest-common-prefix](https://github.com/Pranay2969/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Pranay2969/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Pranay2969/leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Pranay2969/leetcode-submissions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Pranay2969/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Pranay2969/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Pranay2969/leetcode-submissions/tree/master/0242-valid-anagram) |
@@ -104,6 +105,7 @@ My LeetCode.com problem submissions
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Pranay2969/leetcode-submissions/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/Pranay2969/leetcode-submissions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Pranay2969/leetcode-submissions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Pranay2969/leetcode-submissions/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0189-rotate-array) |
@@ -151,6 +153,7 @@ My LeetCode.com problem submissions
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Pranay2969/leetcode-submissions/tree/master/0043-multiply-strings) |
 | [0682-baseball-game](https://github.com/Pranay2969/leetcode-submissions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Pranay2969/leetcode-submissions/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/1929-concatenation-of-array) |
