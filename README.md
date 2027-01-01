@@ -101,6 +101,7 @@ My LeetCode.com problem submissions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pranay2969/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Pranay2969/leetcode-submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Pranay2969/leetcode-submissions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Pranay2969/leetcode-submissions/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/Pranay2969/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
@@ -325,4 +326,8 @@ My LeetCode.com problem submissions
 | [0183-customers-who-never-order](https://github.com/Pranay2969/leetcode-submissions/tree/master/0183-customers-who-never-order) |
 | [0584-find-customer-referee](https://github.com/Pranay2969/leetcode-submissions/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Pranay2969/leetcode-submissions/tree/master/1757-recyclable-and-low-fat-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pranay2969/leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
