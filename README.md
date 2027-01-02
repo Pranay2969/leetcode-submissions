@@ -64,6 +64,7 @@ My LeetCode.com problem submissions
 | [0347-top-k-frequent-elements](https://github.com/Pranay2969/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Pranay2969/leetcode-submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Pranay2969/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pranay2969/leetcode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -79,6 +80,7 @@ My LeetCode.com problem submissions
 | [0125-valid-palindrome](https://github.com/Pranay2969/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Pranay2969/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Pranay2969/leetcode-submissions/tree/master/0844-backspace-string-compare) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pranay2969/leetcode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Trie
 |  |
 | ------- |
