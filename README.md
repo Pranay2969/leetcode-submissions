@@ -74,6 +74,7 @@ My LeetCode.com problem submissions
 | [0038-count-and-say](https://github.com/Pranay2969/leetcode-submissions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Pranay2969/leetcode-submissions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Pranay2969/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0072-edit-distance](https://github.com/Pranay2969/leetcode-submissions/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Pranay2969/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Pranay2969/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Pranay2969/leetcode-submissions/tree/master/0844-backspace-string-compare) |
@@ -179,6 +180,7 @@ My LeetCode.com problem submissions
 | [0053-maximum-subarray](https://github.com/Pranay2969/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Pranay2969/leetcode-submissions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Pranay2969/leetcode-submissions/tree/master/0062-unique-paths) |
+| [0072-edit-distance](https://github.com/Pranay2969/leetcode-submissions/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/Pranay2969/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/Pranay2969/leetcode-submissions/tree/master/0322-coin-change) |
 ## Stack
